@@ -1,0 +1,1425 @@
+.active{
+    color: red !important;
+   }
+
+   
+.main {
+    margin: 0px auto;
+    width: 300px;
+    height: 300px;
+    position: relative;
+  }
+  
+  
+  .big-circle {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    border: 1px solid green;
+    border-radius: 50%;
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+    -webkit-align-items: center;
+    justify-content: center;
+    -webkit-justify-content: center;
+    animation: Rotate 20s linear infinite;
+    -webkit-animation: Rotate 20s linear infinite;
+  }
+  
+  
+  .icon-block {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    border-radius: 50%;
+    display: flex;
+    background-color:red;
+    display: -webkit-flex;
+    align-items: center;
+    -webkit-align-items: center;
+    justify-content: center;
+    -webkit-justify-content: center;
+    box-shadow: 0 2px 4px 0 #3e5ada;
+    -webkit-box-shadow: 0 2px 4px 0 #3e5ada;
+  }
+  
+  .icon-block1 {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    border-radius: 50%;
+    display: flex;
+    background-color:green;
+    display: -webkit-flex;
+    align-items: center;
+    -webkit-align-items: center;
+    justify-content: center;
+    -webkit-justify-content: center;
+    box-shadow: 0 2px 4px 0 #3e5ada;
+    -webkit-box-shadow: 0 2px 4px 0 #3e5ada;
+  }
+  
+  .icon-block1:first-child {
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+  }
+  
+  
+  
+  .icon-block:first-child {
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+  }
+  
+  
+  /* circle content */
+  .circle {
+    animation: circle-rotate 20s linear infinite;
+    -webkit-animation: circle-rotate 20s linear infinite;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(45deg);
+    -webkit-transform: translate(-50%, -50%) rotate(45deg);
+    width: 75%;
+    height: 75%;
+    border: 1px solid red;
+    border-radius: 50%;
+  }
+  
+  /* center logo */
+  .center-logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+  }
+  .center-logo img {
+    max-width: 170px;
+    position: relative;
+    border-radius: 50%;
+  }
+  
+  /* keyframe animation */
+  
+  @keyframes Rotate {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+
+  @keyframes circle-rotate {
+    from {
+      transform: translate(-50%, -50%) rotate(45deg);
+    }
+    to {
+      transform: translate(-50%, -50%) rotate(405deg);
+    }
+  }
+  
+
+
+
+
+:root {
+    --mon: "Montserrat", sans-serif;
+    --blue:#fff;
+    --darkblue: #0a0a36;
+  }
+  
+  .container {
+    
+    width: 100%;
+    margin: auto;
+    padding: 0 15px;
+  }
+  
+  .testimonial-area {
+    background: var(--blue);
+    position: relative;
+    z-index: 2;
+    padding: 10px 0;
+  }
+  
+  .single-testimonial {
+    border: 7px solid #1ca9c9;
+    text-align: center;
+    border-radius: 45px;
+    position: relative;
+    z-index: 2;
+  }
+  
+  
+  .single-testimonial p {
+    color: #000;
+    font-size: 15px;
+    line-height: 24px;
+    padding: 15px 45px 10px 45px;
+    padding-bottom: 10px;
+    position: relative;
+    z-index: 3;
+  }
+ 
+  
+  
+  .client-video {
+    padding-right: 15px;
+  }
+  
+  
+  
+  .client-info {
+    position: relative;
+    z-index: 3;
+  }
+  .client-video img {
+    width: 80px;
+    height: 80px;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 16px rgba(0, 0, 0, 0.16);
+    font-size: 22px;
+  }
+  .client-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    padding-bottom:20px;
+  }
+  .client-details h6{
+    color:#fff;
+    font-weight: 700;
+    font-size: 18px;
+  }
+  .client-info span {
+    display: inline-block;
+    color: #000;
+    font-size: 12px;
+  }
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.fancybox-infobar{
+    background:white !important;
+}
+
+.fancybox-caption__body{
+    color:white !important
+}
+
+.fancybox-button{
+    background-color:#ffffff !important;
+}
+/* Bellow css code for watch page */
+
+#overflowTest {
+  width:100%;
+  height: 380px;
+  overflow-x: hidden;
+  overflow-y: scroll;
+ 
+}
+
+.latestTitle{
+  color:blue !important;
+  font-family: 'Montserreat',Sans-Serif !important;
+  font-weight:700;  
+  font-size:16px !important;
+  margin:5px 0 5px 5px;
+}
+
+div.alignment img{
+
+background-color:#F5F5F5;
+max-height: 80px;
+margin-bottom:10px;
+float:left;
+margin-right:10px;
+}
+
+div.watchback{
+
+background-color:#F5F5F5 !important;
+min-height: 80px;
+border-top: 1px solid red;
+}
+
+
+div.watchback:hover{
+background-color:#e5e5e5;
+ opacity: 0.8;
+}
+
+.watchTitle{
+  color:blue !important;
+  font-family: 'Montserreat',Sans-Serif !important;
+  font-weight:700;  
+  font-size:14px !important;
+  text-decoration: none !important;
+  padding-bottom:1px;
+}
+
+.watchSubTitle{
+  color:black !important;
+  font-family: 'Montserreat',Sans-Serif !important;
+  font-weight:600;  
+  font-size:12px !important;
+  text-decoration: none !important;
+  
+}
+
+
+
+.watch {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding-top: 56.25%; /* 16:9 Aspect Ratio */
+    margin-bottom: 50px;
+}
+
+.responsive-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Bellow NavBar css code */
+
+@media screen and (max-width: 800px) {
+    hr {
+        display: none;
+    }
+
+    .deskTopVersion {
+        display: none;
+    }
+    
+
+    .slider {
+        z-index: 1;
+        margin-top: 1px;
+    }
+
+    .event {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .oictoday {
+        padding-left: 10px;
+        padding-right: 10px;
+        margin-top: 40px;
+    }
+
+    li {
+        list-style: none;
+    }
+
+    a {
+        color: #fff;
+        text-decoration: none;
+    }
+
+
+    .gallery {
+        color: black !important;
+    }
+
+
+    .container {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .highlights {
+        z-index: 1;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+
+
+
+
+
+@media screen and (min-width: 800px) {
+    .coverPhoto {
+        margin-top: -50px;
+        border-top: 2px solid red;
+        margin-bottom: 20px;
+    }
+    
+
+    .slider {
+        z-index: 1;
+        margin-top: -50px;
+        border-top: 2px solid #e2dfd2;
+    }
+
+}
+
+
+.nav-link {
+        color: #000000 !important;
+        font-family: "Montserreat", Sans-Serif !important;
+        font-weight: 600;
+        font-size: 14px !important;
+        text-decoration: none !important;
+    }
+
+    .nav-link:hover {
+        color: #fff !important;
+        
+    }
+
+
+.navbar{
+background-color:#1ca9c9;
+margin-bottom:5px;
+}
+.navbar-brand, .navbar-toggler-icon{
+    color:red !important;
+    margin-top:-10px !important;
+    margin-bottom:-10px !important;
+   
+}
+
+.bar {
+    display: block;
+    background-color: #fff;
+    width: 24px;
+    height: 2px;
+    margin: 6px auto;
+    transition: all 300ms ease-in-out;
+  }
+
+  .navbar-toggler{
+    border:none !important;
+  }
+
+
+  .hamburger.active .bar:nth-child(2) {
+    opacity: 0
+  }
+  
+  .hamburger.active .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  
+  .hamburger.active .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+  
+
+
+
+.deskTopVersion {
+    background-color: #e2dfd2;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
+/*Bellow css code for Mizanur Rahman Azhari*/
+
+.mizanVai {
+    font-family: "Satisfy", cursive;
+    font-weight: 200;
+    color: green;
+    font-size: 3.5vw;
+    text-align: center;
+    padding-top:1vw;
+}
+
+/*Bellow css code for Mizanur Rahman Azhari */
+
+/* Bellow css code for social Media */
+
+.fa-facebook,
+.fa-youtube,
+.fa-twitter,
+.fa-instagram,
+.fa-linkedin,
+.fa-user {
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    padding-top: 3px;
+    padding-left: 6px;
+}
+
+.fa-facebook {
+    border: 1px solid blue;
+    color: blue;
+}
+
+.fa-youtube {
+    border: 1px solid red;
+    color: red;
+}
+
+.fa-twitter {
+    border: 1px solid blue;
+    color: blue;
+}
+
+.fa-instagram {
+    border: 1px solid #d6249f;
+    color: #d6249f;
+}
+
+.fa-linkedin {
+    border: 1px solid blue;
+    color: blue;
+}
+
+.fa-user {
+    border: 1px solid black;
+    color: white;
+    background-color: black;
+}
+
+/* Bellow css code for inline list*/
+
+ul#menu li {
+    display: inline;
+    padding: 0px 7px;
+}
+
+/* Bellow css code for top countdown */
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    color: #2c4a64;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.countdown > div {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.25);
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    border-radius: 5px;
+}
+.number {
+    font-weight: 500;
+    font-size: 15px !important;
+    color: black;
+}
+
+/* Bellow css code for slider zoomeffect */
+
+@-webkit-keyframes zoom {
+    from {
+        -webkit-transform: scale(1, 1);
+    }
+    to {
+        -webkit-transform: scale(1.5, 1.5);
+    }
+}
+
+/* Standard syntax */
+@keyframes zoom {
+    from {
+        transform: scale(1, 1);
+    }
+    to {
+        transform: scale(1.5, 1.5);
+    }
+}
+
+.carousel-item img {
+    -webkit-animation: zoom 20s; /* Chrome, Safari, Opera */
+    animation: zoom 20s;
+    width: 100%;
+}
+
+.carousel-caption {
+    text-align: right !important;
+    margin-bottom: 15% !important;
+}
+
+/* Bellow css code for left side highlight section */
+
+.highlightsSection {
+    margin-top: 50px;
+    text-align: center;
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+
+.highlightsLeft:hover {
+    background-color: #d1d1d1;
+}
+
+
+@media screen and (max-width: 800px) {
+  .circleLeft {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: #89cff0;
+    float:left !important;
+    margin-right: 10px;
+}
+
+
+.highTitleLeft {
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    text-align:left !important;
+}
+
+.highDesLeft {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: left !important;
+    color: #2b2b2b;
+}
+
+.highlightsLeft {
+    background-color: #e5e5e5;
+    padding: 5px 5px 0px 5px;
+    border-radius: 5px;
+}
+
+}
+
+
+
+
+@media screen and (min-width: 800px) {
+
+.highlightsLeft {
+    background-color: #e5e5e5;
+    padding: 5px 5px 0px 0px;
+    border-radius: 5px;
+}
+
+
+.circleLeft {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: #89cff0;
+    float: right;
+    margin-left: 10px;
+}
+
+.highTitleLeft {
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    text-align: right;
+}
+
+.highDesLeft {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: right;
+    color: #2b2b2b;
+}
+
+}
+
+/* Bellow css code for right side highlight section */
+
+.highlightsRight {
+    background-color: #e5e5e5;
+    padding: 5px 0px 0px 5px;
+    border-radius: 5px;
+}
+
+.circleRight {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: #89cff0;
+    float: left;
+    margin-right: 10px;
+}
+
+.highTitleRight {
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    text-align: left;
+}
+
+.highDesRight {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: left;
+    color: #2b2b2b;
+}
+
+
+.modalTitle {
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    text-align: center;
+    border-bottom: 2px solid red;
+    padding-bottom: 15px;
+}
+
+.modalDes {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    text-align: justify;
+    color: #2b2b2b;
+    line-height:1.6;
+}
+
+
+/* Bellow css code for down side highlight section */
+
+.highlightsDown {
+    padding: 30px 0px 30px 0px;
+}
+
+.highlightsDown:hover,
+.highDesDown:hover {
+    color: red;
+    background-color: #d1d1d1;
+
+}
+
+.circleDown {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    margin-right: 10px;
+    alignment: center;
+    margin-bottom: 10px;
+}
+
+.highTitleDown {
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    text-align: center;
+}
+
+.highDesDown {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    color: #2b2b2b;
+}
+
+/* Bellow css code for upcoming event section */
+
+.upcomingEvent {
+    margin-top: 40px;
+    text-align: center;
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.fa-calendar {
+    float: left;
+    margin-top: 5px;
+    margin-right: 19px;
+    font-size: 20px;
+    background-color: #1ca9c9 !important;
+    padding: 5px 5px 5px 5px;
+    color: white;
+    border-radius: 3px;
+}
+
+.fa-map-marker {
+    margin-left: 40px;
+    color: red;
+    margin-bottom: 20px;
+}
+
+.fa-clock-o {
+    color: black;
+}
+
+.event {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: #2b2b2b;
+}
+
+.eventDes {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: left;
+    color: #2b2b2b;
+    margin-bottom: 10px;
+}
+
+.eventTitle {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    text-align: left;
+    color: #2b2b2b;
+    margin-bottom: 10px;
+}
+
+.btn-warning {
+    background-color: #ff5f1f !important;
+}
+
+.content {
+    position: absolute;
+    bottom: 0;
+    background: rgb(0, 0, 0); /* Fallback color */
+    background: rgba(0, 0, 0, 0.5); /* Black background with 0.5 opacity */
+    color: #f1f1f1;
+    width: 100%;
+    padding: 1px;
+}
+
+.con {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.countdownleft {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.countdownleft > div {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.25);
+
+    border-radius: 5px;
+}
+
+.numberl {
+    font-weight: 600;
+    font-size: 15px !important;
+    color: white;
+    font-family: "raleway", sans-serif;
+}
+
+/* Bellow css code for published book section */
+
+.bookDesign {
+    padding: 10px;
+    background-color: white;
+    border: 2px solid #e5e5e5;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+    -webkit-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -moz-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -o-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -ms-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+}
+
+.con {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+    -webkit-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -moz-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -o-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -ms-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+}
+
+.con:hover,
+.bookDesign:hover {
+    -webkit-transform: scale(1.03);
+    -moz-transform: scale(1.03);
+    -o-transform: scale(1.03);
+    -ms-transform: scale(1.03);
+    transform: scale(1.03);
+    box-shadow: 0 26px 50px -10px rgba(0, 0, 0, 0.38),
+        0 10px 20px 0px rgba(0, 0, 0, 0.2), 0 15px 10px -10px rgba(0, 0, 0, 0.2);
+}
+
+.bookDes {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    color: #2b2b2b;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+.bookTitle {
+    font-family: "raleway", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center;
+    color: #2b2b2b;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+.bookShop a {
+    color: red !important;
+    text-decoration: none;
+    text-align: center;
+}
+
+.publishedBook {
+    min-height: 200px;
+    background-color: #89cff0;
+    padding-top: 60px;
+
+    text-align: center;
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+}
+
+/* Bellow css code for oictoday feature section */
+
+.oictodayFeature {
+    padding-top: 30px;
+}
+
+.featureTitle {
+     font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: left;
+    color: #2b2b2b;
+    margin-bottom: 10px;
+}
+
+.featureDes {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    text-align: left;
+    color: #2b2b2b;
+    margin-bottom: 10px;
+}
+
+.sancity {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+    text-align: left;
+    color: #2b2b2b;
+    margin-bottom: 10px;
+}
+
+/* Bellow css code photo Gallery section */
+
+.photoGallery {
+     position: relative;
+    -webkit-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -moz-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -o-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -ms-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+}
+
+.text-block {
+  position: absolute;
+  bottom: 30px;
+  left: 20px;
+  color: white;
+ 
+}
+
+.galleryTitle {
+     font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    
+  
+   
+}
+
+.galleryDes {
+    font-family: "raleway", sans-serif;
+    font-weight: 500;
+    font-size: 13px;
+   
+   
+   
+}
+
+
+
+.photoGallery:hover {
+    -webkit-transform: scale(1.03);
+    -moz-transform: scale(1.03);
+    -o-transform: scale(1.03);
+    -ms-transform: scale(1.03);
+    transform: scale(1.03);
+}
+
+/* Bellow css code for momento  section */
+
+.momentoTitle {
+    margin-top: 50px;
+    text-align: center;
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.momentoDes {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    color: #ffffff !important;
+    margin-bottom: 30px;
+}
+
+.card {
+    padding: 5px;
+    z-index: 999;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+    -webkit-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -moz-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -o-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -ms-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+}
+
+.bookDesign:hover,
+.card:not(.card-plain):not(.card-price):hover {
+    -webkit-transform: scale(1.03);
+    -moz-transform: scale(1.03);
+    -o-transform: scale(1.03);
+    -ms-transform: scale(1.03);
+    transform: scale(1.03);
+    box-shadow: 0 26px 50px -10px rgba(0, 0, 0, 0.38),
+        0 10px 20px 0px rgba(0, 0, 0, 0.2), 0 15px 10px -10px rgba(0, 0, 0, 0.2);
+}
+
+/* Bellow css code for session  section */
+
+.session {
+    margin-top: -30px;
+    text-align: center;
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    margin-bottom: 20px;
+    background-color: white;
+
+    z-index: 999;
+}
+
+.item img {
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.sessionTitle {
+    margin-top: 40px;
+    text-align: left;
+    font-family: "Montserreat", sans-serif;
+    font-weight: 500;
+    font-size: 28px;
+    color: black;
+}
+
+.sessionDes {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    color: black !important;
+}
+
+/* Bellow css code for headshots  section */
+
+.headshot {
+    background-color: #e5e5e5;
+    margin-top: 60px;
+}
+
+.headshotTitle {
+    text-align: center;
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.headshotTitle {
+    text-align: center;
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.item {
+    -webkit-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -moz-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -o-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    -ms-transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+    transition: all 370ms cubic-bezier(0.34, 1.61, 0.7, 1);
+}
+
+.item:not(.card-plain):not(.card-price):hover {
+    -webkit-transform: scale(1.03);
+    -moz-transform: scale(1.03);
+    -o-transform: scale(1.03);
+    -ms-transform: scale(1.03);
+    transform: scale(1.03);
+    box-shadow: 0 26px 50px -10px rgba(0, 0, 0, 0.38),
+        0 10px 20px 0px rgba(0, 0, 0, 0.2), 0 15px 10px -10px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Bellow css code for latest video  section */
+
+.bookDes {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    color: #2b2b2b;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+.bookTitle {
+    font-family: "raleway", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center;
+    color: #2b2b2b;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+/* Bellow css code for blog  section */
+
+.blog-title {
+    font-family: "raleway", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: left;
+    color: #2b2b2b;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+.blog-des {
+    font-family: "raleway", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    text-align: left;
+    color: #2b2b2b;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+/* Bellow css code for latest video  section */
+
+.latestVideo {
+    background: rgba(0, 0, 0, 0.6) !important;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding: 10px;
+}
+
+.latestVideoTitle {
+    text-align: center;
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.fa-play {
+    color: white;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    border: 3px solid white;
+    padding-top: 4px;
+    padding-left: 8px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    cursor: pointer;
+}
+
+.fa-play:hover {
+    color: red;
+    border: 3px solid red;
+}
+
+.vimg {
+    position: relative;
+    width: 100%;
+}
+
+.vimg img {
+    opacity: 0.7;
+}
+
+.vimg img:hover {
+    opacity: 1;
+}
+
+/* Bellow css code for frequently asked question section */
+
+.question {
+    margin-top: 80px;
+    margin-bottom: 90px;
+    padding: 10px;
+}
+
+.freQuestionContentWrapper {
+    font-size: 1em;
+    line-height: 1.4em;
+    max-height: 0px;
+    overflow: hidden;
+    transition: all 0.4s ease-in-out;
+    border-bottom: #000 1px solid;
+    padding-bottom: 10px;
+}
+
+.freQuestionTitle {
+    cursor: pointer;
+    display: block;
+    font-size: 1em;
+    font-weight: 600;
+    padding: 26px 0 0 0;
+    position: relative;
+    margin-bottom: 0;
+    transition: all 0.4s ease-in-out;
+}
+
+.freQuestionTitle::after {
+    border-style: solid;
+    border-width: 1px 1px 0 0;
+    content: " ";
+    display: inline-block;
+    float: right;
+    height: 10px;
+    left: 2px;
+    position: relative;
+    right: 20px;
+    top: 2px;
+    transform: rotate(45deg);
+    transition: 0.35s ease-in-out;
+    vertical-align: top;
+    width: 10px;
+}
+
+.freQuestionTitle:hover {
+    color: #4e4b52;
+}
+
+.freQuestionTrigger:checked + .freQuestionTitle + .freQuestionContentWrapper {
+    max-height: 350px;
+    color: red;
+}
+
+.freQuestionTrigger:checked + .freQuestionTitle {
+    color: red;
+}
+
+.freQuestionTrigger:checked + .freQuestionTitle::after {
+    transform: rotate(135deg);
+    transition: 0.25s ease-in-out;
+}
+
+.freQuestionContent {
+    margin-top: 20px;
+}
+
+input[type="checkbox"] {
+    display: none;
+}
+
+@media only screen and (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+}
+
+/* Bellow css code for latest video  section */
+
+.footerTop {
+    margin-top: 30px;
+    padding: 10px;
+    background-color:#1ca9c9;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+}
+
+.footerDown {
+   
+    background-color: #004f98;
+}
+
+.footerTitle {
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    text-align: center;
+    color: #2b2b2b;
+    margin-bottom: 5px;
+}
+
+.contactTitle {
+    font-family: "Montserreat", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.fa-home {
+    font-size: 30px;
+    color: #ff5733;
+    height: 60px;
+    width: 60px;
+    padding: 15px 0px 0px 16px;
+    background-color: #e1ebee;
+    border-radius: 50%;
+}
+
+.fa-mobile {
+    font-size: 30px;
+    color: #ff5733;
+    height: 60px;
+    width: 60px;
+    padding: 15px 0px 0px 23px;
+    background-color: #e1ebee;
+    border-radius: 50%;
+}
+
+.fa-envelope-o {
+    font-size: 30px;
+    color: #ff5733;
+    height: 60px;
+    width: 60px;
+    padding: 15px 0px 0px 16px;
+    background-color: #e1ebee;
+    border-radius: 50%;
+}
+
+.footerSoIcon ul#menu {
+    background-color: #e1ebee;
+    padding-top: 11px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+}
+
+input[type="submit"] {
+    background-color: #ff5733 !important;
+    border: none;
+    color: white;
+    padding: 11px 24px;
+    text-decoration: none;
+    margin: 4px 2px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.address .card-text {
+    font-family: "Montserreat", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: black;
+    margin-bottom: 5px;
+}
+
+.subscribeTitle {
+    font-family: "Montserreat", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center;
+    color: white;
+    margin-top: 8px;
+}
+
+.copy-text {
+    font-family: "Montserreat", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: white;
+    text-align: center;
+    margin-bottom: 5px;
+}
